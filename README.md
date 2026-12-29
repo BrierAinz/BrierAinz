@@ -1,39 +1,23 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="BrierAinz - local-first AI systems, agents, developer tools and creative infrastructure">
+<img src="./assets/hero.svg" width="100%" alt="BrierAinz - AI agent engineer. Pixel-art night with a world tree, moon and rising embers.">
 
-<br>
+<img src="./assets/terminal.svg" width="100%" alt="Terminal typing what I build: local-first AI agents, Vör Commander, Lilith CLI, and a background in animation and 3D.">
 
-[![Website](https://img.shields.io/badge/WEB-brierstudios.com-D5B96D?style=flat-square)](https://brierstudios.com)
-[![Focus](https://img.shields.io/badge/FOCUS-local--first_AI-6FAFC1?style=flat-square)](https://github.com/BrierAinz?tab=repositories)
-[![Open source](https://img.shields.io/badge/OPEN_SOURCE-upstream_work-8FD8E8?style=flat-square)](https://github.com/pulls?q=is%3Apr+author%3ABrierAinz)
-[![Base](https://img.shields.io/badge/BASE-CDMX-5D6975?style=flat-square)](https://github.com/BrierAinz)
-[![Lilith](https://img.shields.io/badge/LILITH-v4.6.0-D5B96D?style=flat-square)](https://github.com/BrierAinz/lilith-cli/releases/tag/v4.6.0)
-[![Lilith CI](https://img.shields.io/github/actions/workflow/status/BrierAinz/lilith-cli/ci.yml?branch=main&style=flat-square&label=LILITH%20CI)](https://github.com/BrierAinz/lilith-cli/actions)
-
-<h3>Local-first AI systems, terminal tooling, durable memory and creative infrastructure.</h3>
-
-I build agentic software that stays inspectable by its operator: clear state, explicit permissions, practical recovery paths, and tooling that can be understood after the magic wears off.
+[![Web](https://img.shields.io/badge/WEB-brierstudios.com-D5B96D?style=flat-square&labelColor=05080D)](https://brierstudios.com)
+[![Vör](https://img.shields.io/badge/VÖR-vorcommander.app-8FD8E8?style=flat-square&labelColor=05080D)](https://vorcommander.app)
+[![Mail](https://img.shields.io/badge/MAIL-contact@brierstudios.com-C2413A?style=flat-square&labelColor=05080D)](mailto:contact@brierstudios.com)
+[![Open to](https://img.shields.io/badge/OPEN_TO-remote_AI_agent_roles-6FAFC1?style=flat-square&labelColor=05080D)](mailto:contact@brierstudios.com)
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### `> whoami`
 
-### Current Signal
+I'm **Ainz**, an AI agent engineer in Mexico City. I build local-first agent systems where the model proposes and the operator decides: scoped tools, signed approvals, auditable state and a way back when something goes wrong.
 
-- Shipping **Lilith CLI** as a terminal-first AI workspace.
-- Hardening native **Windows** paths for open-source agent tooling.
-- Designing durable memory, retrieval, delegation and rollback boundaries.
-- Connecting local AI systems with creative pipelines and studio infrastructure.
-
-</td>
-<td width="50%" valign="top">
-
-### Operator Contract
+Before software I spent **7 years as a freelance animator, 3D and VTuber model artist** for an entertainment company (under NDA). That is why I care about pipelines that actually ship and interfaces that feel good to use.
 
 ```text
 state         visible before clever
@@ -43,91 +27,68 @@ agents        useful before autonomous
 interfaces    fast before ornamental
 ```
 
-</td>
-</tr>
-</table>
+<img src="./assets/divider.svg" width="100%" alt="">
 
-<img src="./assets/operator-map.svg" width="100%" alt="BrierAinz operating map: agents, memory, tools, interfaces and recovery">
-
-## Workbench
-
-| System | Role | What it is for |
-|---|---:|---|
-| [Lilith CLI](https://github.com/BrierAinz/lilith-cli) | creator / maintainer | Terminal-first AI workspace with durable missions, capability-scoped tooling, memory, orchestration and a Textual IDE. |
-| [Hermes Agent](https://github.com/BrierAinz/hermes-agent) | fork / upstream contributor | Working fork of [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent), focused on native Windows reliability and upstream fixes. |
-| [BrierStudios.com](https://brierstudios.com) | designer / engineer | Public front door for dark-fantasy AI, software and creative-technology work. |
-| [Upstream PRs](https://github.com/pulls?q=is%3Apr+author%3ABrierAinz) | contributor | Compatibility, testing and reliability patches across agent, memory and developer tooling projects. |
-
-See [Upstream Work](./docs/UPSTREAM.md) for the contribution themes I tend to focus on.
-
-## Yggdrasil
-
-<img src="./assets/yggdrasil-ecosystem.svg" width="100%" alt="Yggdrasil nine-realm software ecosystem">
-
-**Yggdrasil** is the architecture I use to keep AI, tooling, interfaces, memory, creative systems and archives in explicit domains instead of letting everything collapse into one shapeless monolith. The operational core stays private by design; public-facing pieces are published when they are useful outside the local ecosystem.
-
-**BrierStudios** is the studio identity behind the work. Its public home is [brierstudios.com](https://brierstudios.com), while GitHub ownership is centralized here under `BrierAinz`.
-
-## Build Surface
+### `> quest log`
 
 <table>
 <tr>
-<td valign="top" width="33%">
-
-### Agents
-
-- local-first orchestration
-- mission state and recovery
-- tool permissions
-- memory and retrieval
-
-</td>
-<td valign="top" width="33%">
-
-### Interfaces
-
-- terminal IDEs
-- Textual TUIs
-- React dashboards
-- operator-facing diagnostics
-
-</td>
-<td valign="top" width="33%">
-
-### Infrastructure
-
-- Python services
-- FastAPI and SQLite
-- Docker and GitHub Actions
-- creative media automation
-
-</td>
+<td width="50%"><a href="https://github.com/BrierAinz/vor-commander"><img src="./assets/quest-vor.svg" width="100%" alt="Vör Commander: Rust MCP gateway for Windows with Ed25519 one-shot approvals, hash-chained audit log, outbound mTLS tunnel and rooted folders."></a></td>
+<td width="50%"><a href="https://github.com/BrierAinz/lilith-cli"><img src="./assets/quest-lilith.svg" width="100%" alt="Lilith CLI: Python terminal AI workspace with agent REPL, Textual TUI IDE, capability-scoped tools, vector memory and durable delegation."></a></td>
 </tr>
 </table>
 
-## Stack
+| Side quest | Role | Notes |
+|---|---|---|
+| [Hermes Agent (fork)](https://github.com/BrierAinz/hermes-agent) | upstream contributor | Working fork of [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) focused on native Windows reliability. |
+| [Upstream PRs](https://github.com/pulls?q=is%3Apr+author%3ABrierAinz) | contributor | Compatibility, testing and reliability fixes across agent, memory and dev tooling projects. See [Upstream Work](./docs/UPSTREAM.md). |
+| [BrierStudios.com](https://brierstudios.com) | designer / engineer | Studio site for dark-fantasy AI, software and creative technology. |
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+### `> inventory`
+
+**Code**
 
 <p>
-<img src="https://img.shields.io/badge/Python-111820?style=flat-square&logo=python&logoColor=8FD8E8" alt="Python">
-<img src="https://img.shields.io/badge/FastAPI-111820?style=flat-square&logo=fastapi&logoColor=8FD8E8" alt="FastAPI">
-<img src="https://img.shields.io/badge/TypeScript-111820?style=flat-square&logo=typescript&logoColor=8FD8E8" alt="TypeScript">
-<img src="https://img.shields.io/badge/React-111820?style=flat-square&logo=react&logoColor=8FD8E8" alt="React">
-<img src="https://img.shields.io/badge/Rust-111820?style=flat-square&logo=rust&logoColor=D5B96D" alt="Rust">
-<img src="https://img.shields.io/badge/Go-111820?style=flat-square&logo=go&logoColor=8FD8E8" alt="Go">
-<img src="https://img.shields.io/badge/SQLite-111820?style=flat-square&logo=sqlite&logoColor=8FD8E8" alt="SQLite">
-<img src="https://img.shields.io/badge/Docker-111820?style=flat-square&logo=docker&logoColor=8FD8E8" alt="Docker">
-<img src="https://img.shields.io/badge/GitHub_Actions-111820?style=flat-square&logo=githubactions&logoColor=D5B96D" alt="GitHub Actions">
-<img src="https://img.shields.io/badge/ComfyUI-111820?style=flat-square&logoColor=8FD8E8" alt="ComfyUI">
+<img src="https://img.shields.io/badge/Rust-05080D?style=for-the-badge&logo=rust&logoColor=D5B96D" alt="Rust">
+<img src="https://img.shields.io/badge/Python-05080D?style=for-the-badge&logo=python&logoColor=8FD8E8" alt="Python">
+<img src="https://img.shields.io/badge/TypeScript-05080D?style=for-the-badge&logo=typescript&logoColor=8FD8E8" alt="TypeScript">
+<img src="https://img.shields.io/badge/MCP-05080D?style=for-the-badge" alt="MCP">
+<img src="https://img.shields.io/badge/FastAPI-05080D?style=for-the-badge&logo=fastapi&logoColor=8FD8E8" alt="FastAPI">
+<img src="https://img.shields.io/badge/SQLite-05080D?style=for-the-badge&logo=sqlite&logoColor=8FD8E8" alt="SQLite">
+<img src="https://img.shields.io/badge/Docker-05080D?style=for-the-badge&logo=docker&logoColor=8FD8E8" alt="Docker">
+<img src="https://img.shields.io/badge/GitHub_Actions-05080D?style=for-the-badge&logo=githubactions&logoColor=D5B96D" alt="GitHub Actions">
 </p>
 
-## Principles
+**Craft**
 
-> Local-first by default. Clear boundaries over accidental complexity. Evidence before confidence. Recoverability before cleverness. Tools should amplify their operator without becoming opaque.
+<p>
+<img src="https://img.shields.io/badge/Blender-05080D?style=for-the-badge&logo=blender&logoColor=D5B96D" alt="Blender">
+<img src="https://img.shields.io/badge/After_Effects-05080D?style=for-the-badge&logo=adobeaftereffects&logoColor=8FD8E8" alt="After Effects">
+<img src="https://img.shields.io/badge/Krita-05080D?style=for-the-badge&logo=krita&logoColor=8FD8E8" alt="Krita">
+<img src="https://img.shields.io/badge/Clip_Studio-05080D?style=for-the-badge&logoColor=8FD8E8" alt="Clip Studio Paint">
+<img src="https://img.shields.io/badge/ComfyUI-05080D?style=for-the-badge&logoColor=D5B96D" alt="ComfyUI">
+</p>
+
+**Languages:** Spanish (native) · English (written, async)
+
+<img src="./assets/divider.svg" width="100%" alt="">
+
+### `> map`
+
+<img src="./assets/realms.svg" width="100%" alt="Yggdrasil: nine realms that keep my systems in explicit domains: core, agents, interfaces, tools, forge, assets, docs, large projects and archive.">
+
+**Yggdrasil** is how I keep AI, tooling, interfaces, memory, creative systems and archives in explicit domains instead of one shapeless monolith. The operational core stays private by design; pieces are published when they are useful outside it.
+
+### `> trail`
+
+<img src="https://raw.githubusercontent.com/BrierAinz/BrierAinz/output/snake-dark.svg" width="100%" alt="Contribution graph eaten by a gold pixel snake.">
 
 <div align="center">
 
-<img src="./assets/brierstudios-strip.svg" width="100%" alt="BrierStudios - Where Ancient Meets Digital">
+<img src="./assets/footer.svg" width="100%" alt="A hooded lantern-bearer walks across a pixel night: roots before branches, systems before spectacle.">
 
-<sub>Roots before branches. Systems before spectacle.</sub>
+<sub>All pixel art in this profile is original and generated from code in <a href="./tools/gen_assets.py">tools/gen_assets.py</a>.</sub>
 
 </div>
