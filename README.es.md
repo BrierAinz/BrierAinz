@@ -36,6 +36,6 @@ Pasé **siete años en animación y arte 3D**. Al componer un plano decido dónd
 
 Español nativo · Inglés escrito, asíncrono · [Contacto](mailto:contact@brierstudios.com)
 
-<img src="https://raw.githubusercontent.com/BrierAinz/BrierAinz/output/snake-dark.svg" width="100%" alt="Serpiente dorada sobre mi gráfico de contribuciones">
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BrierAinz/BrierAinz/output/snake-light.svg"><img src="https://raw.githubusercontent.com/BrierAinz/BrierAinz/output/snake-dark.svg" width="100%" alt="Serpiente dorada sobre mi gráfico de contribuciones"></picture>
 
 <picture><img src="./assets/watch.svg" width="100%" alt="Un caminante lleva un farol por la orilla"></picture>

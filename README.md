@@ -36,6 +36,6 @@ I spent **seven years in animation and 3D art**. When I compose a shot, I decide
 
 Native Spanish · Written English, async · [Get in touch](mailto:contact@brierstudios.com)
 
-<img src="https://raw.githubusercontent.com/BrierAinz/BrierAinz/output/snake-dark.svg" width="100%" alt="Gold snake crossing my contribution graph">
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BrierAinz/BrierAinz/output/snake-light.svg"><img src="https://raw.githubusercontent.com/BrierAinz/BrierAinz/output/snake-dark.svg" width="100%" alt="Gold snake crossing my contribution graph"></picture>
 
 <picture><img src="./assets/watch.svg" width="100%" alt="A lantern keeper walks along the lakeshore"></picture>
