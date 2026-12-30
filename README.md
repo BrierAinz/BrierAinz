@@ -1,94 +1,41 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/hero-dia.svg"><img src="./assets/hero-noche.svg" width="100%" alt="BrierAinz · AI agent engineer. A world tree under the moon."></picture>
 
-<img src="./assets/hero.svg" width="100%" alt="BrierAinz - AI agent engineer. Pixel-art night with a world tree, moon and rising embers.">
+[Español](./README.es.md)
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal typing what I build: local-first AI agents, Vör Commander, Lilith CLI, and a background in animation and 3D.">
+**I build tools that let you review an agent’s edits and sign off on one action at a time.**
 
-[![Web](https://img.shields.io/badge/WEB-brierstudios.com-D5B96D?style=flat-square&labelColor=05080D)](https://brierstudios.com)
-[![Vör](https://img.shields.io/badge/VÖR-vorcommander.app-8FD8E8?style=flat-square&labelColor=05080D)](https://vorcommander.app)
-[![Mail](https://img.shields.io/badge/MAIL-contact@brierstudios.com-C2413A?style=flat-square&labelColor=05080D)](mailto:contact@brierstudios.com)
-[![Open to](https://img.shields.io/badge/OPEN_TO-remote_AI_agent_roles-6FAFC1?style=flat-square&labelColor=05080D)](mailto:contact@brierstudios.com)
+I’m Ainz, an AI agent engineer in Mexico City. Start with [Lilith CLI](https://github.com/BrierAinz/lilith-cli) to read a diff or [Vör Commander](https://github.com/BrierAinz/vor-commander) to see how a signed approval works.
 
-</div>
+**Open to remote roles** · [contact@brierstudios.com](mailto:contact@brierstudios.com) · [BrierStudios](https://brierstudios.com)
 
-<img src="./assets/divider.svg" width="100%" alt="">
+## Selected projects
 
-### `> whoami`
+<a href="https://github.com/BrierAinz/lilith-cli"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/lilith-cli-dia.svg"><img src="./assets/lilith-cli-noche.svg" width="400" alt="Lilith CLI · campfire · Review edits in the terminal · PYTHON 3.11+ / TEXTUAL / MIT"></picture></a> <a href="https://github.com/BrierAinz/vor-commander"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/vor-commander-dia.svg"><img src="./assets/vor-commander-noche.svg" width="400" alt="Vör Commander · gate · Sign a single file write · RUST / WINDOWS / MPL 2.0"></picture></a>
 
-I'm **Ainz**, an AI agent engineer in Mexico City. I build local-first agent systems where the model proposes and the operator decides: scoped tools, signed approvals, auditable state and a way back when something goes wrong.
+<a href="https://github.com/BrierAinz/yggdrasil-forge"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/yggdrasil-forge-dia.svg"><img src="./assets/yggdrasil-forge-noche.svg" width="400" alt="Yggdrasil Forge · tree forge · Resume an image job · PYTHON / REACT / RECOVERY"></picture></a> <a href="https://github.com/BrierAinz/mimir-gateway"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/mimir-gateway-dia.svg"><img src="./assets/mimir-gateway-noche.svg" width="400" alt="Mímir Gateway · well · Route local model requests · PYTHON / FASTAPI / LOCAL"></picture></a>
 
-Before software I spent **7 years as a freelance animator, 3D and VTuber model artist** for an entertainment company (under NDA). That is why I care about pipelines that actually ship and interfaces that feel good to use.
+<a href="https://github.com/BrierAinz/agent-workshop-skills"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/agent-workshop-skills-dia.svg"><img src="./assets/agent-workshop-skills-noche.svg" width="400" alt="Agent Workshop Skills · book · Review tools and git changes · 6 SKILLS / PYTHON / GIT"></picture></a> <a href="https://github.com/BrierAinz/pixel-pose-lab"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/pixel-pose-lab-dia.svg"><img src="./assets/pixel-pose-lab-noche.svg" width="400" alt="Pixel Pose Lab · hand · Measure hand contact · PYTHON / NUMPY / PILLOW"></picture></a>
 
-```text
-state         visible before clever
-permissions   scoped before powerful
-memory        recoverable before automatic
-agents        useful before autonomous
-interfaces    fast before ornamental
-```
+<a href="https://github.com/BrierAinz/shorts-forge"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/shorts-forge-dia.svg"><img src="./assets/shorts-forge-noche.svg" width="400" alt="Shorts Forge · anvil · Compose vertical video · PYTHON / SCENES / VIDEO"></picture></a> <a href="https://github.com/BrierAinz/WinTweaks-public"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/WinTweaks-public-dia.svg"><img src="./assets/WinTweaks-public-noche.svg" width="400" alt="WinTweaks · clock · Preview a windows plan · POWERSHELL / PLAN ONLY / MIT"></picture></a>
 
-<img src="./assets/divider.svg" width="100%" alt="">
+## How I work
 
-### `> quest log`
+<p><picture><img src="./assets/journey.svg" width="100%" alt="A request stops at a gate, gets a seal and returns to the checkpoint after an interruption before reaching the fire."></picture></p>
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/BrierAinz/vor-commander"><img src="./assets/quest-vor.svg" width="100%" alt="Vör Commander: Rust MCP gateway for Windows with Ed25519 one-shot approvals, hash-chained audit log, outbound mTLS tunnel and rooted folders."></a></td>
-<td width="50%"><a href="https://github.com/BrierAinz/lilith-cli"><img src="./assets/quest-lilith.svg" width="100%" alt="Lilith CLI: Python terminal AI workspace with agent REPL, Textual TUI IDE, capability-scoped tools, vector memory and durable delegation."></a></td>
-</tr>
-</table>
+In Lilith I read the patch alongside the test that exercises it. In Vör I sign one request. If a run stops, I check the last checkpoint against the files on disk before I retry.
 
-| Side quest | Role | Notes |
-|---|---|---|
-| [Hermes Agent (fork)](https://github.com/BrierAinz/hermes-agent) | upstream contributor | Working fork of [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) focused on native Windows reliability. |
-| [Upstream PRs](https://github.com/pulls?q=is%3Apr+author%3ABrierAinz) | contributor | Compatibility, testing and reliability fixes across agent, memory and dev tooling projects. See [Upstream Work](./docs/UPSTREAM.md). |
-| [BrierStudios.com](https://brierstudios.com) | designer / engineer | Studio site for dark-fantasy AI, software and creative technology. |
+**Tools** · Python, Rust, PowerShell, Git, SQLite, Textual, Blender and Krita.
 
-<img src="./assets/divider.svg" width="100%" alt="">
+## Animation → engineering
 
-### `> inventory`
+I spent **seven years in animation and 3D art**. When I compose a shot, I decide where the eye should land first. In a code review, that’s the line that changed.
 
-**Code**
+**Today** · I design agent interfaces and approval systems at [BrierStudios](https://brierstudios.com).
 
-<p>
-<img src="https://img.shields.io/badge/Rust-05080D?style=for-the-badge&logo=rust&logoColor=D5B96D" alt="Rust">
-<img src="https://img.shields.io/badge/Python-05080D?style=for-the-badge&logo=python&logoColor=8FD8E8" alt="Python">
-<img src="https://img.shields.io/badge/TypeScript-05080D?style=for-the-badge&logo=typescript&logoColor=8FD8E8" alt="TypeScript">
-<img src="https://img.shields.io/badge/MCP-05080D?style=for-the-badge" alt="MCP">
-<img src="https://img.shields.io/badge/FastAPI-05080D?style=for-the-badge&logo=fastapi&logoColor=8FD8E8" alt="FastAPI">
-<img src="https://img.shields.io/badge/SQLite-05080D?style=for-the-badge&logo=sqlite&logoColor=8FD8E8" alt="SQLite">
-<img src="https://img.shields.io/badge/Docker-05080D?style=for-the-badge&logo=docker&logoColor=8FD8E8" alt="Docker">
-<img src="https://img.shields.io/badge/GitHub_Actions-05080D?style=for-the-badge&logo=githubactions&logoColor=D5B96D" alt="GitHub Actions">
-</p>
+[Contributing upstream](https://github.com/nonatofabio/local_faiss_mcp/pulls?q=is%3Apr+author%3ABrierAinz) · [Studio](https://brierstudios.com) · [Vör](https://vorcommander.app)
 
-**Craft**
+Native Spanish · Written English, async · [Get in touch](mailto:contact@brierstudios.com)
 
-<p>
-<img src="https://img.shields.io/badge/Blender-05080D?style=for-the-badge&logo=blender&logoColor=D5B96D" alt="Blender">
-<img src="https://img.shields.io/badge/After_Effects-05080D?style=for-the-badge&logo=adobeaftereffects&logoColor=8FD8E8" alt="After Effects">
-<img src="https://img.shields.io/badge/Krita-05080D?style=for-the-badge&logo=krita&logoColor=8FD8E8" alt="Krita">
-<img src="https://img.shields.io/badge/Clip_Studio-05080D?style=for-the-badge&logoColor=8FD8E8" alt="Clip Studio Paint">
-<img src="https://img.shields.io/badge/ComfyUI-05080D?style=for-the-badge&logoColor=D5B96D" alt="ComfyUI">
-</p>
+<img src="https://raw.githubusercontent.com/BrierAinz/BrierAinz/output/snake-dark.svg" width="100%" alt="Gold snake crossing my contribution graph">
 
-**Languages:** Spanish (native) · English (written, async)
-
-<img src="./assets/divider.svg" width="100%" alt="">
-
-### `> map`
-
-<img src="./assets/realms.svg" width="100%" alt="Yggdrasil: nine realms that keep my systems in explicit domains: core, agents, interfaces, tools, forge, assets, docs, large projects and archive.">
-
-**Yggdrasil** is how I keep AI, tooling, interfaces, memory, creative systems and archives in explicit domains instead of one shapeless monolith. The operational core stays private by design; pieces are published when they are useful outside it.
-
-### `> trail`
-
-<img src="https://raw.githubusercontent.com/BrierAinz/BrierAinz/output/snake-dark.svg" width="100%" alt="Contribution graph eaten by a gold pixel snake.">
-
-<div align="center">
-
-<img src="./assets/footer.svg" width="100%" alt="A hooded lantern-bearer walks across a pixel night: roots before branches, systems before spectacle.">
-
-<sub>All pixel art in this profile is original and generated from code in <a href="./tools/gen_assets.py">tools/gen_assets.py</a>.</sub>
-
-</div>
+<picture><img src="./assets/watch.svg" width="100%" alt="A lantern keeper walks along the lakeshore"></picture>
